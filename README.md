@@ -4,11 +4,11 @@
 [![rank](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/hungndp/schrodingers-promotion/rank.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
 [![reward](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/hungndp/schrodingers-promotion/reward.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
 
-One line spoken by the one who opened the box — the line `main.py` writes to `/output/entry.txt` (100 characters, no trailing newline):
+One line spoken by the quantum computer itself — the line `main.py` writes to `/output/entry.txt` (97 characters, no trailing newline):
 
-> I opened Schrödinger's box at 9:47: the cat was alive, dead, and — worst of all — promoted above me.
+> Entanglement means your laptop's problems are mine: it forgot 47 passwords today, so I forgot 94.
 
-The mechanism: Schrödinger's cat, reported at a precise time (9:47). The escalation: the cat is not just alive and dead — it got promoted above the speaker. The brief's subject is the punchline: delete the cat and the line collapses.
+The mechanism: entanglement, performed as arithmetic — your laptop forgot 47 passwords, so the entangled speaker forgot 94. The doubling is the joke: the number does the work, and the damage (94 forgotten passwords) lands on the speaker.
 
 ## Run it
 
